@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YOUR_NAME // Digital Card</title>
-<meta name="description" content="YOUR_TAGLINE">
+<meta name="description" content="Cybersecurity | Blue Team & GRC • IT & Network Operations • NOC Engineer / Supervisor">
 <meta property="og:title" content="YOUR_NAME">
-<meta property="og:description" content="YOUR_TAGLINE">
+<meta property="og:description" content="Cybersecurity | Blue Team & GRC • IT & Network Operations • NOC Engineer / Supervisor">
 <meta name="theme-color" content="#05060a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
@@ -48,8 +48,31 @@
     font-family:'Orbitron',sans-serif;font-weight:900;font-size:28px;text-align:center;
     color:#fff;text-shadow:2px 0 var(--pink),-2px 0 var(--cyan);letter-spacing:1px;
   }
-  .role{text-align:center;color:var(--cyan);margin-top:6px;font-size:13px;letter-spacing:1px}
-  .tag{text-align:center;color:var(--dim);font-size:13px;margin:14px 0 22px}
+
+  /* Title block */
+  .titles{
+    margin:18px 0 0; padding:14px 8px;
+    border-top:1px solid rgba(0,240,255,.35);
+    border-bottom:1px solid rgba(0,240,255,.35);
+    background:linear-gradient(90deg,transparent,rgba(0,240,255,.06),transparent);
+    text-align:center;
+  }
+  .t-main{
+    font-family:'Orbitron',sans-serif; font-weight:700; font-size:13px;
+    color:var(--cyan); letter-spacing:1.5px; text-transform:uppercase;
+    text-shadow:0 0 10px rgba(0,240,255,.5);
+  }
+  .t-sub{margin-top:10px;display:flex;flex-direction:column;gap:5px}
+  .t-sub span{font-size:12px;color:var(--text);letter-spacing:1px;text-transform:uppercase}
+  .t-sub span::before{content:"› ";color:var(--pink)}
+
+  /* Location */
+  .loc{
+    text-align:center; font-size:12px; color:var(--dim);
+    letter-spacing:2px; margin:14px 0 22px; text-transform:uppercase;
+  }
+  .loc::before{content:"◉ ";color:var(--pink)}
+
   .btn{
     display:block;text-align:center;text-decoration:none;color:var(--bg);
     background:var(--cyan);font-weight:700;padding:14px;margin-bottom:12px;
@@ -63,17 +86,9 @@
     text-align:center;padding:11px 6px;font-size:13px;transition:.2s;
   }
   .ghost:hover{background:rgba(0,240,255,.12);box-shadow:0 0 12px var(--cyan)}
-  h2{font-size:12px;color:var(--pink);letter-spacing:3px;margin:8px 0 12px}
-  h2::before{content:"// "}
-  .info a{color:var(--text);text-decoration:none;display:block;padding:8px 0;border-bottom:1px dashed #1c2740}
-  .info span{color:var(--dim);display:inline-block;width:70px}
-  .work a{display:block;text-decoration:none;color:var(--text);border-left:2px solid var(--cyan);
-    padding:8px 12px;margin-bottom:10px;background:rgba(0,240,255,.04)}
-  .work a:hover{border-color:var(--pink);background:rgba(255,43,214,.07)}
-  .work b{color:var(--cyan)} .work small{display:block;color:var(--dim)}
   .qr{text-align:center;margin-top:24px}
   .qr img{width:140px;background:#fff;padding:8px}
-  .qr p{font-size:11px;color:var(--dim);margin-top:8px}
+  .qr p{font-size:11px;color:var(--dim);margin-top:8px;letter-spacing:2px}
   footer{text-align:center;font-size:10px;color:var(--dim);margin-top:20px;letter-spacing:2px}
 </style>
 </head>
@@ -82,8 +97,16 @@
   <div class="status">SYS.ONLINE // ID VERIFIED</div>
   <img class="avatar" src="assets/photo.jpg" alt="YOUR_NAME">
   <h1>YOUR_NAME</h1>
-  <div class="role">&gt; YOUR_TITLE @ YOUR_COMPANY</div>
-  <p class="tag">YOUR_TAGLINE</p>
+
+  <div class="titles">
+    <div class="t-main">Cybersecurity | Blue Team &amp; GRC</div>
+    <div class="t-sub">
+      <span>IT &amp; Network Operations</span>
+      <span>NOC Engineer / Supervisor</span>
+    </div>
+  </div>
+
+  <div class="loc">YOUR_CITY, YOUR_COUNTRY</div>
 
   <a class="btn" href="assets/contact.vcf" download>[ SAVE CONTACT ]</a>
 
@@ -92,20 +115,8 @@
     <a class="ghost" href="https://linkedin.com/in/YOUR_HANDLE" target="_blank" rel="noopener">LINKEDIN</a>
     <a class="ghost" href="https://github.com/YOUR_HANDLE" target="_blank" rel="noopener">GITHUB</a>
     <a class="ghost" href="https://YOUR_BOOKING_OR_SITE" target="_blank" rel="noopener">BOOK A CALL</a>
-  </div>
-
-  <h2>CONTACT</h2>
-  <div class="info">
-    <a href="tel:+YOUR_PHONE"><span>TEL</span>+YOUR PHONE</a>
-    <a href="mailto:YOUR_EMAIL"><span>MAIL</span>YOUR_EMAIL</a>
-    <a><span>LOC</span>YOUR_CITY</a>
-  </div>
-
-  <h2 style="margin-top:22px">PORTFOLIO</h2>
-  <div class="work">
-    <a href="https://PROJECT_1_URL" target="_blank" rel="noopener"><b>PROJECT_1</b><small>One-line description</small></a>
-    <a href="https://PROJECT_2_URL" target="_blank" rel="noopener"><b>PROJECT_2</b><small>One-line description</small></a>
-    <a href="https://PROJECT_3_URL" target="_blank" rel="noopener"><b>PROJECT_3</b><small>One-line description</small></a>
+    <a class="ghost" href="mailto:YOUR_EMAIL">EMAIL</a>
+    <a class="ghost" href="https://x.com/YOUR_HANDLE" target="_blank" rel="noopener">X</a>
   </div>
 
   <div class="qr">
