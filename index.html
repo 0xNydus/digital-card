@@ -1,129 +1,333 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YOUR_NAME // Digital Card</title>
-<meta name="description" content="Cybersecurity | Blue Team & GRC • IT & Network Operations • NOC Engineer / Supervisor">
-<meta property="og:title" content="YOUR_NAME">
-<meta property="og:description" content="Cybersecurity | Blue Team & GRC • IT & Network Operations • NOC Engineer / Supervisor">
-<meta name="theme-color" content="#05060a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#05060a; --panel:#0b0f1a; --cyan:#00f0ff; --pink:#ff2bd6;
-    --text:#d6e4ff; --dim:#7b8aa8;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    min-height:100vh; background:var(--bg); color:var(--text);
-    font-family:'JetBrains Mono',monospace; line-height:1.5;
-    display:flex; justify-content:center; padding:24px 16px;
-    background-image:
-      linear-gradient(rgba(0,240,255,.05) 1px,transparent 1px),
-      linear-gradient(90deg,rgba(0,240,255,.05) 1px,transparent 1px);
-    background-size:32px 32px;
-  }
-  body::after{ /* scanlines */
-    content:""; position:fixed; inset:0; pointer-events:none;
-    background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.18) 3px);
-  }
-  .card{
-    width:100%; max-width:420px; background:var(--panel);
-    border:1px solid var(--cyan); padding:28px 22px;
-    box-shadow:0 0 24px rgba(0,240,255,.25), inset 0 0 40px rgba(0,240,255,.05);
-    clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,20px 100%,0 calc(100% - 20px));
-    position:relative;
-  }
-  .status{font-size:11px;color:var(--cyan);letter-spacing:2px;margin-bottom:18px}
-  .status::before{content:"● ";animation:blink 1.4s infinite}
-  @keyframes blink{50%{opacity:.2}}
-  .avatar{
-    width:104px;height:104px;object-fit:cover;display:block;margin:0 auto 16px;
-    border:2px solid var(--pink); box-shadow:0 0 16px var(--pink);
-    clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
-  }
-  h1{
-    font-family:'Orbitron',sans-serif;font-weight:900;font-size:28px;text-align:center;
-    color:#fff;text-shadow:2px 0 var(--pink),-2px 0 var(--cyan);letter-spacing:1px;
-  }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vishnu Menon // Digital Card</title>
+    <meta
+      name="description"
+      content="Cybersecurity | Blue Team & GRC • IT & Network Operations • NOC Engineer / Supervisor"
+    />
+    <meta property="og:title" content="Vishnu Menon" />
+    <meta
+      property="og:description"
+      content="Cybersecurity | Blue Team & GRC • IT & Network Operations • NOC Engineer / Supervisor"
+    />
+    <meta name="theme-color" content="#05060a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #05060a;
+        --panel: #0b0f1a;
+        --cyan: #00f0ff;
+        --pink: #ff2bd6;
+        --text: #d6e4ff;
+        --dim: #7b8aa8;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "JetBrains Mono", monospace;
+        line-height: 1.5;
+        display: flex;
+        justify-content: center;
+        padding: 24px 16px;
+        background-image:
+          linear-gradient(rgba(0, 240, 255, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0, 240, 255, 0.05) 1px, transparent 1px);
+        background-size: 32px 32px;
+      }
+      body::after {
+        /* scanlines */
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background: repeating-linear-gradient(
+          transparent 0 2px,
+          rgba(0, 0, 0, 0.18) 3px
+        );
+      }
+      .card {
+        width: 100%;
+        max-width: 420px;
+        background: var(--panel);
+        border: 1px solid var(--cyan);
+        padding: 28px 22px;
+        box-shadow:
+          0 0 24px rgba(0, 240, 255, 0.25),
+          inset 0 0 40px rgba(0, 240, 255, 0.05);
+        clip-path: polygon(
+          0 0,
+          calc(100% - 20px) 0,
+          100% 20px,
+          100% 100%,
+          20px 100%,
+          0 calc(100% - 20px)
+        );
+        position: relative;
+      }
+      .status {
+        font-size: 11px;
+        color: var(--cyan);
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+      }
+      .status::before {
+        content: "● ";
+        animation: blink 1.4s infinite;
+      }
+      @keyframes blink {
+        50% {
+          opacity: 0.2;
+        }
+      }
+      .avatar {
+        width: 104px;
+        height: 104px;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto 16px;
+        border: 2px solid var(--pink);
+        box-shadow: 0 0 16px var(--pink);
+        clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+      }
+      h1 {
+        font-family: "Orbitron", sans-serif;
+        font-weight: 900;
+        font-size: 28px;
+        text-align: center;
+        color: #fff;
+        text-shadow:
+          2px 0 var(--pink),
+          -2px 0 var(--cyan);
+        letter-spacing: 1px;
+      }
 
-  /* Title block */
-  .titles{
-    margin:18px 0 0; padding:14px 8px;
-    border-top:1px solid rgba(0,240,255,.35);
-    border-bottom:1px solid rgba(0,240,255,.35);
-    background:linear-gradient(90deg,transparent,rgba(0,240,255,.06),transparent);
-    text-align:center;
-  }
-  .t-main{
-    font-family:'Orbitron',sans-serif; font-weight:700; font-size:13px;
-    color:var(--cyan); letter-spacing:1.5px; text-transform:uppercase;
-    text-shadow:0 0 10px rgba(0,240,255,.5);
-  }
-  .t-sub{margin-top:10px;display:flex;flex-direction:column;gap:5px}
-  .t-sub span{font-size:12px;color:var(--text);letter-spacing:1px;text-transform:uppercase}
-  .t-sub span::before{content:"› ";color:var(--pink)}
+      /* Title block */
+      .titles {
+        margin: 18px 0 0;
+        padding: 14px 8px;
+        border-top: 1px solid rgba(0, 240, 255, 0.35);
+        border-bottom: 1px solid rgba(0, 240, 255, 0.35);
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(0, 240, 255, 0.06),
+          transparent
+        );
+        text-align: center;
+      }
+      .t-main {
+        font-family: "Orbitron", sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        color: var(--cyan);
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+      }
+      .t-sub {
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      .t-sub span {
+        font-size: 12px;
+        color: var(--text);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+      .t-sub span::before {
+        content: "› ";
+        color: var(--pink);
+      }
 
-  /* Location */
-  .loc{
-    text-align:center; font-size:12px; color:var(--dim);
-    letter-spacing:2px; margin:14px 0 22px; text-transform:uppercase;
-  }
-  .loc::before{content:"◉ ";color:var(--pink)}
+      /* Location */
+      .loc {
+        text-align: center;
+        font-size: 12px;
+        color: var(--dim);
+        letter-spacing: 2px;
+        margin: 14px 0 22px;
+        text-transform: uppercase;
+      }
+      .loc::before {
+        content: "◉ ";
+        color: var(--pink);
+      }
 
-  .btn{
-    display:block;text-align:center;text-decoration:none;color:var(--bg);
-    background:var(--cyan);font-weight:700;padding:14px;margin-bottom:12px;
-    letter-spacing:1px;transition:.2s;
-    clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));
-  }
-  .btn:hover,.btn:active{background:var(--pink);box-shadow:0 0 18px var(--pink)}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
-  .ghost{
-    text-decoration:none;color:var(--cyan);border:1px solid var(--cyan);
-    text-align:center;padding:11px 6px;font-size:13px;transition:.2s;
-  }
-  .ghost:hover{background:rgba(0,240,255,.12);box-shadow:0 0 12px var(--cyan)}
-  .qr{text-align:center;margin-top:24px}
-  .qr img{width:140px;background:#fff;padding:8px}
-  .qr p{font-size:11px;color:var(--dim);margin-top:8px;letter-spacing:2px}
-  footer{text-align:center;font-size:10px;color:var(--dim);margin-top:20px;letter-spacing:2px}
-</style>
-</head>
-<body>
-<main class="card">
-  <div class="status">SYS.ONLINE // ID VERIFIED</div>
-  <img class="avatar" src="assets/photo.jpg" alt="YOUR_NAME">
-  <h1>YOUR_NAME</h1>
+      .btn {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        color: var(--bg);
+        background: var(--cyan);
+        font-weight: 700;
+        padding: 14px;
+        margin-bottom: 12px;
+        letter-spacing: 1px;
+        transition: 0.2s;
+        clip-path: polygon(
+          0 0,
+          calc(100% - 12px) 0,
+          100% 12px,
+          100% 100%,
+          12px 100%,
+          0 calc(100% - 12px)
+        );
+      }
+      .btn:hover,
+      .btn:active {
+        background: var(--pink);
+        box-shadow: 0 0 18px var(--pink);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+      .ghost {
+        text-decoration: none;
+        color: var(--cyan);
+        border: 1px solid var(--cyan);
+        text-align: center;
+        padding: 11px 6px;
+        font-size: 13px;
+        transition: 0.2s;
+      }
+      .ghost:hover {
+        background: rgba(0, 240, 255, 0.12);
+        box-shadow: 0 0 12px var(--cyan);
+      }
+      .qr {
+        text-align: center;
+        margin-top: 24px;
+      }
+      .qr img {
+        width: 140px;
+        background: #fff;
+        padding: 8px;
+      }
+      .qr p {
+        font-size: 11px;
+        color: var(--dim);
+        margin-top: 8px;
+        letter-spacing: 2px;
+      }
+      .share {
+        display: block;
+        width: 140px;
+        margin: 14px auto 0;
+        cursor: pointer;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: var(--pink);
+        background: transparent;
+        border: 1px solid var(--pink);
+        padding: 10px;
+        clip-path: polygon(
+          0 0,
+          calc(100% - 9px) 0,
+          100% 9px,
+          100% 100%,
+          9px 100%,
+          0 calc(100% - 9px)
+        );
+        transition: 0.2s;
+      }
+      .share:hover,
+      .share:active {
+        background: rgba(255, 43, 214, 0.12);
+        box-shadow: 0 0 16px var(--pink);
+      }
+      .cap {
+        font-size: 11px;
+        color: var(--dim);
+        letter-spacing: 2px;
+        margin-top: 10px;
+      }
+      footer {
+        text-align: center;
+        font-size: 10px;
+        color: var(--dim);
+        margin-top: 20px;
+        letter-spacing: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="status">SYS.ONLINE // ID VERIFIED</div>
+      <img class="avatar" src="assets/photo.jpg" alt="YOUR_NAME" />
+      <h1>Vishnu Menon</h1>
 
-  <div class="titles">
-    <div class="t-main">Cybersecurity | Blue Team &amp; GRC</div>
-    <div class="t-sub">
-      <span>IT &amp; Network Operations</span>
-      <span>NOC Engineer / Supervisor</span>
-    </div>
-  </div>
+      <div class="titles">
+        <div class="t-main">Cybersecurity | Blue Team &amp; GRC</div>
+        <div class="t-sub">
+          <span>IT &amp; Network Operations</span>
+          <span>NOC Engineer / Supervisor</span>
+        </div>
+      </div>
 
-  <div class="loc">YOUR_CITY, YOUR_COUNTRY</div>
+      <div class="loc">Dubai, United Arab Emirates</div>
 
-  <a class="btn" href="assets/contact.vcf" download>[ SAVE CONTACT ]</a>
+      <a class="btn" href="assets/contact.vcf" download>[ SAVE CONTACT ]</a>
 
-  <div class="grid">
-    <a class="ghost" href="assets/cv.pdf" target="_blank" rel="noopener">CV.PDF</a>
-    <a class="ghost" href="https://linkedin.com/in/YOUR_HANDLE" target="_blank" rel="noopener">LINKEDIN</a>
-    <a class="ghost" href="https://github.com/YOUR_HANDLE" target="_blank" rel="noopener">GITHUB</a>
-    <a class="ghost" href="https://YOUR_BOOKING_OR_SITE" target="_blank" rel="noopener">BOOK A CALL</a>
-    <a class="ghost" href="mailto:YOUR_EMAIL">EMAIL</a>
-    <a class="ghost" href="https://x.com/YOUR_HANDLE" target="_blank" rel="noopener">X</a>
-  </div>
+      <div class="grid">
+        <a class="ghost" href="assets/cv.pdf" target="_blank" rel="noopener"
+          >CV</a
+        >
+        <a
+          class="ghost"
+          href="https://linkedin.com/in/vmenon21"
+          target="_blank"
+          rel="noopener"
+          >LINKEDIN</a
+        >
+        <a
+          class="ghost"
+          href="https://github.com/0xNydus"
+          target="_blank"
+          rel="noopener"
+          >GITHUB</a
+        >
+        <a class="ghost" href="mailto:YOUR_EMAIL">EMAIL</a>
+        <!--<a
+          class="ghost"
+          href="https://YOUR_BOOKING_OR_SITE"
+          target="_blank"
+          rel="noopener"
+          >BOOK A CALL</a
+        > 
+        <a
+          class="ghost"
+          href="https://x.com/YOUR_HANDLE"
+          target="_blank"
+          rel="noopener"
+          >X</a> -->
+      </div>
 
-  <div class="qr">
-    <img src="assets/qr.svg" alt="QR code to this card">
-    <p>SCAN TO SHARE</p>
-  </div>
-  <footer>END OF TRANSMISSION</footer>
-</main>
-</body>
+      <div class="qr">
+        <img src="assets/qr.svg" alt="QR code to this card" />
+        <br />
+        <button class="share" id="shareBtn" type="button">[ SHARE ]</button>
+      </div>
+      <footer>END OF TRANSMISSION</footer>
+    </main>
+  </body>
 </html>
