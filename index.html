@@ -255,6 +255,9 @@
         background: rgba(255, 43, 214, 0.12);
         box-shadow: 0 0 16px var(--pink);
       }
+      #shareMenu{margin:14px 0 0}
+      #shareMenu[hidden]{display:none}
+      #shareMenu .ghost{background:transparent;cursor:pointer;font-family:inherit}
       .cap {
         font-size: 11px;
         color: var(--dim);
@@ -326,8 +329,49 @@
         <img src="assets/qr.svg" alt="QR code to this card" />
         <br />
         <button class="share" id="shareBtn" type="button">[ SHARE ]</button>
+        <div class="grid" id="shareMenu" hidden></div>
       </div>
       <footer>END OF TRANSMISSION</footer>
     </main>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var btn  = document.getElementById('shareBtn');
+      var menu = document.getElementById('shareMenu');
+      if (!btn) return;
+
+      var url   = location.href.split('#')[0];
+      var title = 'YOUR_NAME // Digital Card';
+      var text  = 'Cybersecurity | Blue Team & GRC • NOC Engineer / Supervisor';
+      var msg   = encodeURIComponent(text + ' ' + url);
+
+      function showMenu() {
+        menu.innerHTML =
+          '<a class="ghost" target="_blank" rel="noopener" href="https://wa.me/?text=' + msg + '">WHATSAPP</a>' +
+          '<a class="ghost" target="_blank" rel="noopener" href="https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text) + '">TELEGRAM</a>' +
+          '<a class="ghost" href="mailto:?subject=' + encodeURIComponent(title) + '&body=' + msg + '">EMAIL</a>' +
+          '<button class="ghost" type="button" id="copyBtn">COPY LINK</button>';
+        menu.hidden = false;
+        document.getElementById('copyBtn').onclick = function () {
+          var b = this;
+          function done() { b.textContent = 'COPIED ✓'; }
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link:', url); });
+          } else {
+            window.prompt('Copy this link:', url);
+          }
+      };
+  }
+
+  btn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: title, text: text, url: url }).catch(function (err) {
+        if (err && err.name !== 'AbortError') showMenu();  // real failure: show backup menu
+      });
+    } else {
+      menu.hidden ? showMenu() : (menu.hidden = true);     // no native menu: toggle backup menu
+    }
+  });
+});
+</script>
   </body>
 </html>
